@@ -8,6 +8,6 @@ Welcome to the Mavreas-Engine wiki!
 ### Converting files to KTX
 * For converting normal 2D textures you can use the `toktx` tool provided with [KTX-Software](https://github.com/KhronosGroup/KTX-Software) 
 * For converting HDR files to cubemaps you can use [glTF IBL Sampler](https://github.com/KhronosGroup/glTF-IBL-Sampler)
-* Or for both purposes you can use or [NVIDIA Texture Tools Exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
+* Or for both purposes you can use [NVIDIA Texture Tools Exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 
 ***
