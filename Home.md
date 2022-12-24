@@ -12,6 +12,3 @@ Welcome to the Mavreas-Engine wiki!
 * Or for both purposes you can use [NVIDIA Texture Tools Exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 
 ***
-Converting hdr environment maps can be done with [cmft](https://github.com/dariomanesku/cmft) like this:
-
-
